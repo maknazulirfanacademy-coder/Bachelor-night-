@@ -1,0 +1,39 @@
+{
+  "name": "nafisa-abdulazeez-bachelors-night",
+  "version": "1.0.0",
+  "description": "Interactive multiplayer Bachelor's Night mobile web game celebrating the marriage of Nafisa & AbdulAzeez, created by SHITTU QUADRI ADESHINA in felicitation with the Groom.",
+  "author": "SHITTU QUADRI ADESHINA",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently \"node server/index.mjs\" \"vite\"",
+    "build": "vite build",
+    "start": "node server/index.mjs",
+    "preview": "npm run build && npm start",
+    "test:engine": "node tests/engine.test.mjs"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.109.0",
+    "canvas-confetti": "^1.9.3",
+    "express": "^4.21.2",
+    "lucide-react": "^0.475.0",
+    "peerjs": "^1.5.4",
+    "qrcode": "^1.5.4",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "ws": "^8.18.1"
+  },
+  "devDependencies": {
+    "@types/canvas-confetti": "^1.9.0",
+    "@types/qrcode": "^1.5.5",
+    "@types/react": "^18.3.0",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "autoprefixer": "^10.4.20",
+    "concurrently": "^9.1.2",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5.7.3",
+    "vite": "^6.0.11"
+  }
+}
