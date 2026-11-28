@@ -62,6 +62,18 @@ export const HomeView: React.FC<HomeViewProps> = ({
           <span>{EVENT_META.creatorTribute}</span>
         </div>
 
+        {/* Couple photo (file lives in the /public folder; hides itself if missing) */}
+        <div className="mx-auto mt-3 h-52 w-40 sm:h-64 sm:w-48 overflow-hidden rounded-3xl border-2 border-gold/60 shadow-2xl">
+          <img
+            src={`${import.meta.env.BASE_URL}1795811288854.jpg`}
+            alt="The happy couple"
+            className="h-full w-full object-cover object-top"
+            onError={(e) => {
+              e.currentTarget.parentElement!.style.display = 'none';
+            }}
+          />
+        </div>
+
         <div className="pt-2">
           <p className="text-xs uppercase tracking-[0.28em] text-emerald-400 font-bold">
             💍 Marriage Celebration &amp; Brotherhood Showdown
@@ -273,4 +285,4 @@ export const HomeView: React.FC<HomeViewProps> = ({
       </footer>
     </div>
   );
-};
+}
